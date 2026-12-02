@@ -10,7 +10,7 @@
   <itunes:image href="https://tyrone777git.github.io/duskchapters-podcast/cover.jpg"/>
   <itunes:category text="Leisure"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Tue, 01 Dec 2026 13:01:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:01:11 +0000</lastBuildDate>
   <item>
     <title>A Gentle Sleep Story: The Six Swans | Grimm Folk Tale</title>
     <description>Drift off with The Six Swans, an old tale of a brave sister, her six brothers turned to swans, and the long, quiet work of setting them free. Told slowly and softly, with calm narration meant to ease a busy mind toward sleep.
@@ -24,6 +24,19 @@ This is a public-domain story by the Brothers Grimm, retold for rest.
     <guid isPermaLink="false">duskchapters-ep77</guid>
     <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
     <itunes:duration>779</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>The Pearlwright&#x27;s Vow | Full Wolf Shifter Fated Mates Romance Audiobook</title>
+    <description>When the sea begins to swallow her pack&#x27;s den, pearl-diver omega Maren is the only one who can hear the sleeping tide-magic beneath their drowned moon-shrine. To wake it in time, she must trust a guarded alpha who has kept everyone at arm&#x27;s length, and the deeper they dive together, the harder it is to ignore the bond pulling them toward each other. A slow-burn fated mates story of courage, loyalty, and a heroine who refuses to let her home go under.
+
+The Pearlwright&#x27;s Vow is part of Moonlit Bonds, a playlist of original, complete, full-length wolf shifter fantasy romance audiobooks. Every story is family-friendly, PG-13, and built around a strong heroine and a love worth waiting for. Settle in, press play, and listen free on the Dusk Chapters channel.
+
+#WolfShifterRomance #FatedMates #Rom</description>
+    <enclosure url="https://tyrone777git.github.io/duskchapters-podcast/episodes/ep76.mp3" length="53420924" type="audio/mpeg"/>
+    <guid isPermaLink="false">duskchapters-ep76</guid>
+    <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>8903</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
