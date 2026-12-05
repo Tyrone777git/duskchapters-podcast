@@ -10,7 +10,7 @@
   <itunes:image href="https://tyrone777git.github.io/duskchapters-podcast/cover.jpg"/>
   <itunes:category text="Leisure"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Fri, 04 Dec 2026 13:01:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:34:42 +0000</lastBuildDate>
   <item>
     <title>A Gentle Sleep Story: The Goose Girl | Brothers Grimm Folk Tale</title>
     <description>The Goose Girl is an old tale of a princess sent far from home, who loses her place and finds quiet strength tending a flock of geese in a strange kingdom. Told slowly and softly, with the harder edges gently smoothed, it follows her through green fields, wind, and small kindnesses until everything settles where it belongs.
@@ -24,6 +24,19 @@ The Goose Girl is a public-domain story from the Brothers Grimm, retold here for
     <guid isPermaLink="false">duskchapters-ep79</guid>
     <pubDate>Thu, 03 Dec 2026 02:00:00 +0000</pubDate>
     <itunes:duration>998</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>The Bellfounder&#x27;s Thaw | Full Wolf Shifter Romance Audiobook</title>
+    <description>When the great thaw-bell of a mountain wolf pack cracks, spring winter refuses to end and the valley begins to fail. Quiet omega bell-tuner Wren has spent her life in the shadows of the bell tower, but she discovers that only her voice, joined with the stern alpha&#x27;s fated bond, can wake the old magic that keeps her home alive. Slow-burn tension, a guarded alpha, and a bond neither of them expected make this a cozy, heartfelt fated mates story.
+
+&quot;Moonlit Bonds&quot; is a playlist of original, complete, full-length wolf shifter fantasy romance audiobooks on Dusk Chapters. Every story is wholesome, family-friendly, and PG-13, with strong heroines, fated mates, and a happy ending. Press play, settle in, and enjoy the whole story for free.
+
+#WolfShifterRomance #FullAudiobook #FatedMates #AlphaRomanc</description>
+    <enclosure url="https://tyrone777git.github.io/duskchapters-podcast/episodes/ep78.mp3" length="48909404" type="audio/mpeg"/>
+    <guid isPermaLink="false">duskchapters-ep78</guid>
+    <pubDate>Sat, 05 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>8151</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
