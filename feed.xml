@@ -10,7 +10,7 @@
   <itunes:image href="https://tyrone777git.github.io/duskchapters-podcast/cover.jpg"/>
   <itunes:category text="Leisure"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Tue, 08 Dec 2026 13:00:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:00:54 +0000</lastBuildDate>
   <item>
     <title>Let this old tale quiet your mind: The Valiant Little Tailor</title>
     <description>The Valiant Little Tailor is a gentle old folk tale about a small, clever tailor who swats seven flies with one blow and sets out into the world with nothing but his wit and a good-natured heart. In this slow, calming retelling, giants, kings, and clever bargains drift by softly, with every sharp edge worn smooth so you can let go of the day.
@@ -24,6 +24,17 @@ This is a public-domain story from the Brothers Grimm, retold for rest.
     <guid isPermaLink="false">duskchapters-ep81</guid>
     <pubDate>Mon, 07 Dec 2026 02:00:00 +0000</pubDate>
     <itunes:duration>1307</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>The Thistledown Oath | Full Wolf Shifter Romance Audiobook | Fated Mates</title>
+    <description>The old boundary-song that keeps the Ashenmere wolves safe is fading, and winter is coming fast. Wren, a quiet wool-dyer who can hear the colors in magic, is the only one who can hear exactly where the song is breaking. To rewake it before the valley closes, she must stand beside the guarded young alpha of a rival pack, a man who trusts no one and has every reason not to. Between frost-bitten hillsides and a bargain neither pack wanted, an unlikely bond begins to take hold.
+
+Moonlit Bonds is a playlist of original, complete wolf-shifter fantasy romance audiobooks on the Dusk Chapters channel. Every story is told from start to finish, with a strong heroine, fated mates, and a slow-burn love that stays wholesome and family-friendly. Settle in, press play, and enjoy a full audiobook for free.</description>
+    <enclosure url="https://tyrone777git.github.io/duskchapters-podcast/episodes/ep80.mp3" length="52751324" type="audio/mpeg"/>
+    <guid isPermaLink="false">duskchapters-ep80</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>8791</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
