@@ -10,7 +10,7 @@
   <itunes:image href="https://tyrone777git.github.io/duskchapters-podcast/cover.jpg"/>
   <itunes:category text="Leisure"/>
   <itunes:explicit>false</itunes:explicit>
-  <lastBuildDate>Wed, 09 Dec 2026 13:00:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:35:12 +0000</lastBuildDate>
   <item>
     <title>Let this old tale quiet your mind: The Valiant Little Tailor</title>
     <description>The Valiant Little Tailor is a gentle old folk tale about a small, clever tailor who swats seven flies with one blow and sets out into the world with nothing but his wit and a good-natured heart. In this slow, calming retelling, giants, kings, and clever bargains drift by softly, with every sharp edge worn smooth so you can let go of the day.
@@ -162,6 +162,21 @@ Moonlit Bonds is a playlist of original, complete wolf-shifter fantasy romance a
     <guid isPermaLink="false">duskchapters-ep71</guid>
     <pubDate>Wed, 25 Nov 2026 02:00:00 +0000</pubDate>
     <itunes:duration>7178</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>A Gentle Sleep Story: Rip Van Winkle | American Folk Tale</title>
+    <description>Rip Van Winkle is the old Catskills tale of a kind, easygoing man who wanders up a misty mountain, falls into a very long sleep, and wakes to a village that has quietly changed around him. This telling is slow and soft, with plenty of room to let your thoughts loosen and drift.
+
+Dusk Chapters is a channel of calm, gently narrated sleep stories for anyone who wants to wind down at the end of a busy day. No sudden sounds, no cliffhangers, just a steady voice and a quiet place to rest.
+
+This is a public-domain story by Washington Irving (1819), retold here for rest.
+
+#sleepstory #bedtimestory #ripvanwinkle #folktale #calmnarration</description>
+    <enclosure url="https://tyrone777git.github.io/duskchapters-podcast/episodes/ep70.mp3" length="8276780" type="audio/mpeg"/>
+    <guid isPermaLink="false">duskchapters-ep70</guid>
+    <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>1379</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
